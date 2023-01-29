@@ -1,6 +1,6 @@
 ### Welcome to the NodePasta wiki!
 
-[[TK GUI User's Guide|TK_Users_Guide.md]]
+[[TK GUI User's Guide|TK_Users_Guide]]
 
 ### Developers
 Node Development Guide: Coming Soon
